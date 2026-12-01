@@ -1,12 +1,86 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My First Website</title>
+    <title>Food Recipes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #e58b55;
+            color: white;
+            padding: 25px;
+        }
+
+        input {
+            padding: 12px;
+            width: 60%;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+        }
+
+        .recipes {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 30px;
+        }
+
+        .recipe {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            width: 200px;
+        }
+
+        button {
+            background: #e58b55;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Hello World!</h1>
-    <p>This is my first website!</p>
+    <header>
+        <h1>🍓 Food Recipes</h1>
+        <p>Discover delicious meals and learn how to cook!</p>
+    </header>
+
+    <h2>What do you want to cook today?</h2>
+
+    <input type="text" placeholder="Search for recipes...">
+
+    <div class="recipes">
+
+        <div class="recipe">
+            <h3>🍝 Pasta</h3>
+            <p>Delicious and easy pasta recipes.</p>
+            <button>View Recipe</button>
+        </div>
+
+        <div class="recipe">
+            <h3>🍕 Pizza</h3>
+            <p>Make your own homemade pizza.</p>
+            <button>View Recipe</button>
+        </div>
+
+        <div class="recipe">
+            <h3>🍰 Desserts</h3>
+            <p>Sweet treats for everyone.</p>
+            <button>View Recipe</button>
+        </div>
+
+    </div>
 
 </body>
 </html>
