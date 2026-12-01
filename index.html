@@ -58,7 +58,12 @@
 
     <h2>What do you want to cook today?</h2>
 
-    <input type="text" placeholder="Search for recipes...">
+    <input 
+    type="text" 
+    id="searchInput"
+    placeholder="Search for recipes..."
+    onkeyup="searchRecipes()"
+>
 
     <div class="recipes">
 
@@ -81,6 +86,22 @@
         </div>
 
     </div>
+<script>
+function searchRecipes() {
+    let input = document.getElementById("searchInput").value.toLowerCase();
 
+    let recipes = document.getElementsByClassName("recipe");
+
+    for (let i = 0; i < recipes.length; i++) {
+        let name = recipes[i].innerText.toLowerCase();
+
+        if (name.includes(input)) {
+            recipes[i].style.display = "block";
+        } else {
+            recipes[i].style.display = "none";
+        }
+    }
+}
+</script>
 </body>
 </html>
